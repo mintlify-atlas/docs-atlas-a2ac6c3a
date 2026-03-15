@@ -1,0 +1,139 @@
+{
+  "projectType": "saas",
+  "projectName": "Grafikart.fr",
+  "projectDescription": "A full-stack French web platform for developers offering video tutorials, courses, a community forum, and premium subscriptions built with Symfony and Preact.",
+  "theme": "almond",
+  "primaryColor": "#05656c",
+  "lightColor": "#7cb4b4",
+  "darkColor": "#c7dedf",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "project-structure"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "architecture/overview",
+              "architecture/domain-layer",
+              "architecture/http-layer",
+              "architecture/infrastructure"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Features",
+        "groups": [
+          {
+            "group": "Content",
+            "pages": [
+              "features/courses",
+              "features/formations",
+              "features/blog"
+            ]
+          },
+          {
+            "group": "Community",
+            "pages": [
+              "features/forum",
+              "features/comments",
+              "features/notifications"
+            ]
+          },
+          {
+            "group": "Users & Auth",
+            "pages": [
+              "features/authentication",
+              "features/premium",
+              "features/school"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": [
+              "development/environment",
+              "development/docker",
+              "development/seeding"
+            ]
+          },
+          {
+            "group": "Workflow",
+            "pages": [
+              "development/testing",
+              "development/linting",
+              "development/deployment"
+            ]
+          },
+          {
+            "group": "Frontend",
+            "pages": [
+              "development/assets",
+              "development/javascript"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/courses",
+              "api/forum",
+              "api/comments",
+              "api/notifications",
+              "api/premium",
+              "api/search"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Video tutorial courses and formations organized by technology",
+    "Premium subscription system with Stripe and PayPal integration",
+    "Community forum with topics and replies",
+    "OAuth authentication (GitHub, Google, Facebook, Discord)",
+    "School management for group/enterprise accounts",
+    "Blog with categories and posts",
+    "Real-time notifications via Mercure",
+    "Admin panel for content and user management",
+    "Search functionality across content",
+    "Badge system for user achievements"
+  ],
+  "publicApiSurface": [
+    "GET /api/search",
+    "GET /api/badges",
+    "GET /api/comments",
+    "POST /api/comments",
+    "GET /api/notifications",
+    "POST /api/notifications",
+    "GET /api/forum/topics",
+    "POST /api/forum/topics",
+    "POST /api/premium",
+    "GET /api/profile",
+    "POST /api/progress",
+    "GET /api/technologies",
+    "POST /api/contact",
+    "POST /api/stripe/webhook",
+    "POST /api/discord"
+  ]
+}
